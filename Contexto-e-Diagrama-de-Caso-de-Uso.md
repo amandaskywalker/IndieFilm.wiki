@@ -1,1 +1,1 @@
-![image](https://github.com/amandaskywalker/IndieFilm/assets/54778522/551a503f-07e9-456c-ad71-a3bce19d0d15)
+![image](https://github.com/amandaskywalker/IndieFilm/assets/54778522/c867f327-1397-436e-bb02-f95f61807113)
